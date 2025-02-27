@@ -1,24 +1,25 @@
 Durante esta semana hemos tenido que realizar tres modelos en Simulink. Como base, para tener una idea de cómo teníamos que hacerlo, hemos usado un modelo de ejemplo que hizo el profesor en la clase del 20 de septiembre.
 
-> [Modelo de Ejemplo: Parpadeo RGB](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Ejemplos_Clase/ParpadeoRGB.slx)
+> [Modelo de Ejemplo: Parpadeo RGB](https://github.com/010000010100011101010000/PIERO/blob/master/Ejemplos_Clase/ParpadeoRGB.slx)
 
 ### ÍNDICE
-1. [Modelo señalización Batería con Leds](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-modelos-en-Simulink#modelo-se%C3%B1alizaci%C3%B3n-bater%C3%ADa-con-leds)
-2. [Modelo movimiento Motores](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-modelos-en-Simulink#modelo-movimiento-motores)
-3. [Modelo Sensores Distancia](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-modelos-en-Simulink#modelo-sensores-distancia)
-4. [Modelos hechos en clase](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-modelos-en-Simulink#modelos-hechos-en-clase)
-   1. [Leds](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-modelos-en-Simulink#leds)
-   2. [Motores](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-modelos-en-Simulink#motores)
-   3. [Sensores distancia](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-modelos-en-Simulink#sensores-distancia)
+1. [Modelo señalización Batería con Leds](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-modelos-en-Simulink#modelo-se%C3%B1alizaci%C3%B3n-bater%C3%ADa-con-leds)
+2. [Modelo movimiento Motores](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-modelos-en-Simulink#modelo-movimiento-motores)
+3. [Modelo Sensores Distancia](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-modelos-en-Simulink#modelo-sensores-distancia)
+4. [Modelos hechos en clase](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-modelos-en-Simulink#modelos-hechos-en-clase)
+   1. [Leds](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-modelos-en-Simulink#leds)
+   2. [Motores](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-modelos-en-Simulink#motores)
+   3. [Sensores distancia](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-modelos-en-Simulink#sensores-distancia)
 
 ## Modelo señalización Batería con Leds
 En este primer modelo nos pedían usar el led RGB para señalizar el estado de la batería, donde si esta tenía más de 11.2V que el led estuviese en azul, si estaba entre 11.2V y 11V en rojo y cuando bajase de 11V parpadeando en rojo.
 
 En la aplicación real la información de la batería nos la dará el **sensor de batería**, pero para probar el funcionamiento del modelo usaremos una constante y un deslizador (slider) para poder variar el valor fácilmente durante la simulación. Empleando comparadores y puertas lógicas realizamos el control necesario para seguir las especificaciones requeridas, obteniendo así el modelo de la imagen.
 
-![Modelo en Simulink de la señalización del estado de la batería con un led RGB](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/1_PrimerosModelos/BateriaLeds.png)
+![Modelo en Simulink de la señalización del estado de la batería con un led RGB](https://github.com/user-attachments/assets/4f35e451-6682-42e4-9b0d-b904865952ff)
 
-> [Archivo de Simulink BateriaLEds.slx](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Tareas/1_Primeros_Modelos/BateriaLeds.slx)
+
+> [Archivo de Simulink BateriaLEds.slx](https://github.com/010000010100011101010000/PIERO/blob/master/Tareas/1_Primeros_Modelos/BateriaLeds.slx)
 
 Como se puede ver en la imagen, hemos dejado preparado la entrada analógica para poder probarlo en un futuro con el sensor de batería
 
@@ -29,18 +30,19 @@ Sabiendo esto, para el modelo, hemos vuelto a poner la entrada con una constante
 
 Con todo eso obtenemos el modelo de la imagen.
 
-![Imagen del modelo de Simulink del control de dos motores en función de una entrada numérica](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/1_PrimerosModelos/MovimientoMotores.png)
+![Imagen del modelo de Simulink del control de dos motores en función de una entrada numérica](https://github.com/user-attachments/assets/ec2db1a9-443c-4a75-9414-20a74cf2f59a)
 
-> [Archivo de Simulink MovimientoMotores.slx](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Tareas/1_Primeros_Modelos/MovimientoMotores.slx)
+
+> [Archivo de Simulink MovimientoMotores.slx](https://github.com/010000010100011101010000/PIERO/blob/master/Tareas/1_Primeros_Modelos/MovimientoMotores.slx)
 
 ## Modelo Sensores Distancia
 En este tercer y último modelo tenemos que calcular la distancia en función de lo que recibimos por los pines del sensor. En mi caso he realizado el del **sonar US-016**, donde la información de la distancia viene por pin "Out" analógico, donde estará entre 0V y VCC. 
 
 Como se dejará el pin "Range" desconectado para que mida hasta 300cm, y hay 1024 escalones a causa de los 10 bits usaremos una ganancia que compense estos valores. Junto a una constante y un deslizador para la entrada podemos obtener el modelo que se puede ver en la imagen.
 
-![Imagen del modelo de Simulink de la medida de la distancia](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/1_PrimerosModelos/SensoresDistancia.png)
+![Imagen del modelo de Simulink de la medida de la distancia](https://github.com/user-attachments/assets/a3b01e3b-e0b5-4ecc-9b9e-c9467e9a1340)
 
-> [Archivo de Simulink SensoresDistancia.slx](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Tareas/1_Primeros_Modelos/SensoresDistancia.slx)
+> [Archivo de Simulink SensoresDistancia.slx](https://github.com/010000010100011101010000/PIERO/blob/master/Tareas/1_Primeros_Modelos/SensoresDistancia.slx)
 
 ## Modelos hechos en clase
 Una vez en clase el profesor nos ha mostrado la manera que él recomienda para hacer estos modelos. Para que quede todo recogido en un mismo lugar voy a adjuntar aquí también los diferentes archivos e imágenes. La principal diferencia es que los ha hecho en vez de como modelos de Simulink, como subsistemas. Así se pueden usar en diferentes modelos todas las veces que hagan falta fácilmente.
@@ -48,28 +50,31 @@ Una vez en clase el profesor nos ha mostrado la manera que él recomienda para h
 ### Leds
 El de los leds hizo un subsistema para que dependiendo de una entrada de 0-15, al ser 4 bits que fueran los 3 colores del RGB y el cuarto bit el parpadeo. De forma que posteriormente la implementación a la batería únicamente sería adaptar la señal de la batería para que a cada intervalo diera la señal correspondiente a la respuesta solicitada.
 
-![Imagen del subsistema de Simulink de la lógica de los Leds](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/1_PrimerosModelos/Clase_Leds.png)
+![Imagen del subsistema de Simulink de la lógica de los Leds](https://github.com/user-attachments/assets/3c73b502-fef3-469a-8649-11b418796cf7)
+
 
 Para probar/aplicar el subsistema únicamente se incluye a un modelo y se le pasa el número que se quiera poner.
 
-![Imagen de la implementación del subsistema de los Leds a un modelo](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/1_PrimerosModelos/Clase_Leds2.png)
+![Imagen de la implementación del subsistema de los Leds a un modelo](https://github.com/user-attachments/assets/b592d001-30ab-479a-a02f-91ce3c26031c)
+
 
 En nuestro caso lo probamos inclusive con el PIERO y funcionaba perfectamente
 
-> [Archivo de Simulink Clase_Leds.slx](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Tareas/1_Primeros_Modelos/Clase_Leds.slx)
+> [Archivo de Simulink Clase_Leds.slx](https://github.com/010000010100011101010000/PIERO/blob/master/Tareas/1_Primeros_Modelos/Clase_Leds.slx)
 
 ### Motores
 En el caso de los motores la lógica es muy similar a la que realizamos nosotros. Pero para evitar usar conmutadores ha usado un bloque llamado *Saturation*.
 
-![Imagen del subsistema de Simulink de la lógica de los motores](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/1_PrimerosModelos/Clase_Motores.png)
+![Imagen del subsistema de Simulink de la lógica de los motores](https://github.com/user-attachments/assets/53bacf38-9655-4bb7-b239-5d0e50074d89)
+
 
 Y de nuevo para aplicar el subsistema este debe añadirse a un modelo.
 
-![Imagen de la implementación del subsistema de los motores](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/1_PrimerosModelos/Clase_Motores2.png)
+![Imagen de la implementación del subsistema de los motores](https://github.com/user-attachments/assets/7c333d0d-8ad4-42f8-9f33-e1fd99355630)
 
 Este también lo probamos (en este caso fue el modelo de mi compañero de grupo Manuel, así que no está depurado) y también funcionaba perfectamente.
 
-> [Archivo de Simulink Clase_MovimientoMotores.slx](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Tareas/1_Primeros_Modelos/Clase_MovimientoMotores.slx)
+> [Archivo de Simulink Clase_MovimientoMotores.slx](https://github.com/010000010100011101010000/PIERO/blob/master/Tareas/1_Primeros_Modelos/Clase_MovimientoMotores.slx)
 
 
 ### Sensores Distancia
