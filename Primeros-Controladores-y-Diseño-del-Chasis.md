@@ -80,8 +80,8 @@ Finalmente obteniendo así el siguiente modelo 3D que representa la idea que se 
 Recalcar que la rueda loca no esta en este último modelo más completo pero sí que está preparado su montaje debajo de las baterías.
 
 Aprovechando las herramientas de SolidWorks también se ha hecho croquis de las diferentes partes que se han diseñado. Tanto el chasis como la tapa superior y la cubierta inferior.
-> [Croquis Chasis](https://github.com/010000010100011101010000/PIERO/blob/master/Imagenes/3_ChasisPIERO/Chasis_1.0.pdf)
+> [Croquis Chasis](https://github.com/010000010100011101010000/PIERO/blob/master/Croquis/Croquis1.0/Chasis_1.0.pdf)
 
-> [Croquis Tapa](https://github.com/010000010100011101010000/PIERO/blob/master/Imagenes/3_ChasisPIERO/Tapa.pdf)
+> [Croquis Tapa](https://github.com/010000010100011101010000/PIERO/blob/master/Croquis/Croquis1.0/Tapa.pdf)
 
-> [Croquis Cubierta Inferior](https://github.com/010000010100011101010000/PIERO/blob/master/Imagenes/3_ChasisPIERO/CubiertaInferior.pdf)
+> [Croquis Cubierta Inferior](https://github.com/010000010100011101010000/PIERO/blob/master/Croquis/Croquis1.0/CubiertaInferior.pdf)
