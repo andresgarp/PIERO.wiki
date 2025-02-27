@@ -3,20 +3,20 @@ Para esta semana se nos pidió realizar un primer controlador muy simple que dep
 Por otra parte, aprovechando que ya han llegado todos los dispositivos hemos estado toda la semana diseñando el chasis del robot. La carcasa donde se colocarán y montarán todas las partes buscando un funcionamiento óptimo sin olvidar la estética.
 
 ### ÍNDICE
-1. [Controladores](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#controladores)
-   - [Señalización Luces](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#se%C3%B1alizaci%C3%B3n-luces)
-   - [Controlador Motor](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#controlador-motor)
+1. [Controladores](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#controladores)
+   - [Señalización Luces](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#se%C3%B1alizaci%C3%B3n-luces)
+   - [Controlador Motor](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#controlador-motor)
 
-2. [Chasis del PIERO](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#chasis-del-piero)
+2. [Chasis del PIERO](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#chasis-del-piero)
 
 # Controladores
 Como hemos comentado tendremos que hacer dos controladores, que como entrada tengan la señal que nos proporciona el sensor de distancia y como salida la señal adaptada que van a recibir los leds o los motores. De forma que el modelo en general sería la siguiente imagen.
 
-![Imagen del modelo de Simulink donde se usan dos controladores para los Leds y los motores](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/2_PrimerosControladores/EvitaParedes.png)
+![Imagen del modelo de Simulink donde se usan dos controladores para los Leds y los motores](https://github.com/user-attachments/assets/d0bf2385-2e9d-49cf-a100-3ebc4e4b6c60)
 
-Los subsistemas ***Sensores, Motores y Leds*** son los [modelos hechos en clase](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-modelos-en-Simulink#modelos-hechos-en-clase) que se encuentran en la página anterior.
+Los subsistemas ***Sensores, Motores y Leds*** son los [modelos hechos en clase](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-modelos-en-Simulink#modelos-hechos-en-clase) que se encuentran en la página anterior.
 
-> [Modelo de Simulink Evita_Paredes.slx](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Tareas/2_Primeros_Controladores/EvitaParedes.slx)
+> [Modelo de Simulink Evita_Paredes.slx](https://github.com/010000010100011101010000/PIERO/blob/master/Tareas/2_Primeros_Controladores/EvitaParedes.slx)
 
 ## Señalización Luces
 El primer controlador que hemos implementado es un subsistema que dependiendo de la distancia enciende el Led con un color u otro:
@@ -25,12 +25,12 @@ El primer controlador que hemos implementado es un subsistema que dependiendo de
 * Distancia entre 25 y 100 cm: Led Verde Fijo
 * Distancia > 100 cm: Led Verde Parpadeante
 
-![Imagen del controlador Señalización Luces](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/2_PrimerosControladores/Se%C3%B1alizacionLuces.png)
+![Imagen del controlador Señalización Luces](https://github.com/user-attachments/assets/b4c12ae1-b47b-4941-bef0-8906f01d55fd)
 
 ## Controlador Motor
 La lógica de este motor es muy simple, únicamente se usa un multiplexor y demultiplexor para conectar el sensor izquierdo con la rueda derecha y el sensor derecho con la rueda izquierda. De forma que al detectar un obstáculo por uno de los sensores, la rueda que se frene sea la opuesta.
 
-![Imagen del controlador de los motores](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/2_PrimerosControladores/ControladorMotor.png)
+![Imagen del controlador de los motores](https://github.com/user-attachments/assets/1e764767-a3ec-4c00-b225-3e012a69de0f)
 
 En caso de hacer falta se podría implementar una ganancia o una saturación para limitar o suavizar la señal.
 
@@ -39,12 +39,15 @@ Durante toda la semana también se ha estado diseñando en Solidworks el chasis 
 
 El primer croquis de como se buscaba que fuera el PIERO es el siguiente:
 
-![Croquis PIERO](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/3_ChasisPIERO/CroquisPIERO.jpg)
+![Croquis PIERO](https://github.com/user-attachments/assets/fa629025-cbae-416f-b94d-ade99a8eb0f1)
 
 Con esa idea en mente se ha ido diseñando todo obteniendo el siguiente chasis:
-![Chasis PIERO Isométrica](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/3_ChasisPIERO/ChasisIsometrica.png)
-![Chasis PIERO Arriba](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/3_ChasisPIERO/ChasisArriba.png)
-![Chasis PIERO Debajo](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/3_ChasisPIERO/ChasisDebajo.png)
+![Chasis PIERO Isométrica](https://github.com/user-attachments/assets/54bf7ee0-a8f8-440c-8d93-619e17917130)
+
+![Chasis PIERO Arriba](https://github.com/user-attachments/assets/49457342-0134-4dc7-8fe9-f1b9840dfa6e)
+
+![Chasis PIERO Debajo](https://github.com/user-attachments/assets/ba1540cc-5b1b-488b-8f62-07f9356b3ed2)
+
 
 Para visualizar mejor como quedaría el robot montado se han descargado modelos de los diferentes dispositivos de internet y se han adaptado a la medida de los nuestros (a excepción de los motores que sí que los diseñamos nosotros).
 > [Enlace modelo Arduino Mega 2560](https://grabcad.com/library/arduino-mega-2560-8)
@@ -67,15 +70,18 @@ Para visualizar mejor como quedaría el robot montado se han descargado modelos 
 
 Finalmente obteniendo así el siguiente modelo 3D que representa la idea que se buscará que tenga el PIERO
 
-![PIERO Isométrica](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/3_ChasisPIERO/PIEROIsometrica.png)
-![PIERO Arriba](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/3_ChasisPIERO/PIEROArriba.png)
-![PIERO Debajo](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/3_ChasisPIERO/PIERODebajo.png)
+![PIERO Isométrica](https://github.com/user-attachments/assets/f7edddd5-c6e4-40f1-b7df-fe4172aaf42c)
+
+![PIERO Arriba](https://github.com/user-attachments/assets/069bf3e2-6cff-41fd-b4f8-110e2edb7177)
+
+![PIERO Debajo](https://github.com/user-attachments/assets/374e8db9-ae4d-4438-adf2-fc556999fc2c)
+
 
 Recalcar que la rueda loca no esta en este último modelo más completo pero sí que está preparado su montaje debajo de las baterías.
 
 Aprovechando las herramientas de SolidWorks también se ha hecho croquis de las diferentes partes que se han diseñado. Tanto el chasis como la tapa superior y la cubierta inferior.
-> [Croquis Chasis](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/3_ChasisPIERO/Chasis_1.0.pdf)
+> [Croquis Chasis](https://github.com/010000010100011101010000/PIERO/blob/master/Imagenes/3_ChasisPIERO/Chasis_1.0.pdf)
 
-> [Croquis Tapa](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/3_ChasisPIERO/Tapa.pdf)
+> [Croquis Tapa](https://github.com/010000010100011101010000/PIERO/blob/master/Imagenes/3_ChasisPIERO/Tapa.pdf)
 
-> [Croquis Cubierta Inferior](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/3_ChasisPIERO/CubiertaInferior.pdf)
+> [Croquis Cubierta Inferior](https://github.com/010000010100011101010000/PIERO/blob/master/Imagenes/3_ChasisPIERO/CubiertaInferior.pdf)
