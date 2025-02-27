@@ -1,11 +1,11 @@
 Esta primera semana nos plantearon una tarea tipo puzle donde cada componente del grupo debía investigar acerca de un elemento de los que se van a usar a lo largo de todo el proyecto. En mi caso es el estudio de los diferentes componentes físicos del robot.
 
 ### ÍNDICE
-* [Dispositivos del robot](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Partes-del-PIERO#dispositivos-del-robot)
-  - [Arduino ATmega 2560](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Partes-del-PIERO#arduino-atmega-2560)
-  - [Sensores](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Partes-del-PIERO#sensores)
-  - [Actuadores](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Partes-del-PIERO#actuadores)
-  - [Otros elementos](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Partes-del-PIERO#otros-elementos)
+* [Dispositivos del robot](https://github.com/010000010100011101010000/PIERO/wiki/Partes-del-PIERO#dispositivos-del-robot)
+  - [Arduino ATmega 2560](https://github.com/010000010100011101010000/PIERO/wiki/Partes-del-PIERO#arduino-atmega-2560)
+  - [Sensores](https://github.com/010000010100011101010000/PIERO/wiki/Partes-del-PIERO#sensores)
+  - [Actuadores](https://github.com/010000010100011101010000/PIERO/wiki/Partes-del-PIERO#actuadores)
+  - [Otros elementos](https://github.com/010000010100011101010000/PIERO/wiki/Partes-del-PIERO#otros-elementos)
 
 # Dispositivos del robot
 
