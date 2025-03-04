@@ -3,20 +3,20 @@ Para esta semana se nos pidió realizar un primer controlador muy simple que dep
 Por otra parte, aprovechando que ya han llegado todos los dispositivos hemos estado toda la semana diseñando el chasis del robot. La carcasa donde se colocarán y montarán todas las partes buscando un funcionamiento óptimo sin olvidar la estética.
 
 ### ÍNDICE
-1. [Controladores](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#controladores)
-   - [Señalización Luces](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#se%C3%B1alizaci%C3%B3n-luces)
-   - [Controlador Motor](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#controlador-motor)
+1. [Controladores](https://github.com/andresgarp/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#controladores)
+   - [Señalización Luces](https://github.com/andresgarp/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#se%C3%B1alizaci%C3%B3n-luces)
+   - [Controlador Motor](https://github.com/andresgarp/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#controlador-motor)
 
-2. [Chasis del PIERO](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#chasis-del-piero)
+2. [Chasis del PIERO](https://github.com/andresgarp/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#chasis-del-piero)
 
 # Controladores
 Como hemos comentado tendremos que hacer dos controladores, que como entrada tengan la señal que nos proporciona el sensor de distancia y como salida la señal adaptada que van a recibir los leds o los motores. De forma que el modelo en general sería la siguiente imagen.
 
 ![Imagen del modelo de Simulink donde se usan dos controladores para los Leds y los motores](https://github.com/user-attachments/assets/d0bf2385-2e9d-49cf-a100-3ebc4e4b6c60)
 
-Los subsistemas ***Sensores, Motores y Leds*** son los [modelos hechos en clase](https://github.com/010000010100011101010000/PIERO/wiki/Primeros-modelos-en-Simulink#modelos-hechos-en-clase) que se encuentran en la página anterior.
+Los subsistemas ***Sensores, Motores y Leds*** son los [modelos hechos en clase](https://github.com/andresgarp/PIERO/wiki/Primeros-modelos-en-Simulink#modelos-hechos-en-clase) que se encuentran en la página anterior.
 
-> [Modelo de Simulink Evita_Paredes.slx](https://github.com/010000010100011101010000/PIERO/blob/master/Tareas/2_Primeros_Controladores/EvitaParedes.slx)
+> [Modelo de Simulink Evita_Paredes.slx](https://github.com/andresgarp/PIERO/blob/master/Tareas/2_Primeros_Controladores/EvitaParedes.slx)
 
 ## Señalización Luces
 El primer controlador que hemos implementado es un subsistema que dependiendo de la distancia enciende el Led con un color u otro:
@@ -80,8 +80,8 @@ Finalmente obteniendo así el siguiente modelo 3D que representa la idea que se 
 Recalcar que la rueda loca no esta en este último modelo más completo pero sí que está preparado su montaje debajo de las baterías.
 
 Aprovechando las herramientas de SolidWorks también se ha hecho croquis de las diferentes partes que se han diseñado. Tanto el chasis como la tapa superior y la cubierta inferior.
-> [Croquis Chasis](https://github.com/010000010100011101010000/PIERO/blob/master/Croquis/Croquis1.0/Chasis_1.0.pdf)
+> [Croquis Chasis](https://github.com/andresgarp/PIERO/blob/master/Croquis/Croquis1.0/Chasis_1.0.pdf)
 
-> [Croquis Tapa](https://github.com/010000010100011101010000/PIERO/blob/master/Croquis/Croquis1.0/Tapa.pdf)
+> [Croquis Tapa](https://github.com/andresgarp/PIERO/blob/master/Croquis/Croquis1.0/Tapa.pdf)
 
-> [Croquis Cubierta Inferior](https://github.com/010000010100011101010000/PIERO/blob/master/Croquis/Croquis1.0/CubiertaInferior.pdf)
+> [Croquis Cubierta Inferior](https://github.com/andresgarp/PIERO/blob/master/Croquis/Croquis1.0/CubiertaInferior.pdf)
