@@ -1,9 +1,10 @@
 Se nos pedía un vídeo donde se observara al robot evitando las paredes donde también se visualizaran los leds cambiando de color en función de los sensores. Además está semana se mejoro el primer diseño del robot (1.0) dando luz a una nueva versión (1.1).
 
 ### ÍNDICE
-1. [Evita Paredes](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Evitar-paredes-y-PIERO-1.1#evita-paredes)
-   1. [Vídeo evitando paredes](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Evitar-paredes-y-PIERO-1.1#v%C3%ADdeo-evitando-paredes)
-2. [PIERO 1.1](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Evitar-paredes-y-PIERO-1.1#piero-11)
+1. [Evita Paredes](https://github.com/andresgarp/PIERO/wiki/Evitar-paredes-y-PIERO-1.1#evita-paredes)
+   1. [Calibración de los Sensores](https://github.com/andresgarp/PIERO/wiki/Evitar-paredes-y-PIERO-1.1#calibraci%C3%B3n-de-los-sensores)
+   2. [Vídeo evitando paredes](https://github.com/andresgarp/PIERO/wiki/Evitar-paredes-y-PIERO-1.1#v%C3%ADdeo-evitando-paredes)
+2. [PIERO 1.1](https://github.com/andresgarp/PIERO/wiki/Evitar-paredes-y-PIERO-1.1#piero-11)
 
 # Evita Paredes
 Como hemos comentado, en la tarea se pide subir un vídeo donde se vea el funcionamiento del PIERO. Más exactamente:
@@ -12,24 +13,24 @@ Como hemos comentado, en la tarea se pide subir un vídeo donde se vea el funcio
 3. Calibración de sensores, con varias medidas y su valor
 4. Piero evitando paredes (en un rincón y cerca de la puerta)
 
-Para ello se tomará de base el modelo diseñado en ["Primeros Controladores"](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis). Donde se han modificado los correspondientes subsistemas para que se adapten a nuestro robot.
+Para ello se tomará de base el modelo diseñado en ["Primeros Controladores"](https://github.com/andresgarp/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#controladores). Donde se han modificado los correspondientes subsistemas para que se adapten a nuestro robot.
 
-<img src="https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/6_EvitaParedes/Modelo%20Evita%20Paredes.png" width="800">
+<img src="https://github.com/user-attachments/assets/08e88c18-61ed-4a85-870f-4fc9c997f3ee" width="800">
 
 .
 
 Se han puesto nuestros pines correspondientes según indicamos en ["Conexión Sensores y Actuadores"](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Montaje-del-PIERO#conexi%C3%B3n-sensores-y-actuadores), quedando los subsistemas de la siguiente forma:
 
 ### Sensores
-<img src="https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/6_EvitaParedes/Sensores.png" width="600">
+<img src="https://github.com/user-attachments/assets/30ca933d-6fcd-466e-9437-610811a7fe23" width="600">
 
 ### Motores
-<img src="https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/6_EvitaParedes/Motores.png" width="700">
+<img src="https://github.com/user-attachments/assets/69658545-d55a-44e9-b4ea-bb60743a42cb" width="700">
 
 Como se explico en páginas anteriores, los pines Enable, tanto A como B, se mantienen con el "jumper" puesto, por tanto están siempre encendidos. Y tanto la velocidad como la orientación de los motores se controlan mediante los cuatro pines IN1, IN2, IN3 y IN4.
 
 ### Leds
-<img src="https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/6_EvitaParedes/Leds.png" width="700">
+<img src="https://github.com/user-attachments/assets/37fb14e6-7d03-4b74-bf97-2d4e5569fcb7" width="700">
 
 En nuestro caso se han usado dos Leds, por tanto, como ahora mismo queremos que ambos estén encendidos del mismo color las dos salidas de cada color se conectan a la lógica correspondiente.
 
@@ -42,19 +43,19 @@ El código de colores que se ha seguido para esta tarea es el mismo que se uso t
 
 El control se ha modificado por uno mediante puertas lógicas mejor.
 
-<img src="https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/6_EvitaParedes/Se%C3%B1alizaci%C3%B3n%20Luces.png" width="700">
+<img src="https://github.com/user-attachments/assets/5b78c11f-bd6d-4191-b0e8-4e622464fb70" width="700">
 
 
 ### Controlador Motores
 
 Por último el controlador de los motores se ha dejado prácticamente igual, únicamente añadiendo una saturación para evitar cambios muy bruscos cuando los sensores miden distancias muy grandes. Aún así, al ser un control tan directo recurrentemente el robot tiene acelerones.
 
-<img src="https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/6_EvitaParedes/Controlador%20Motor.png" width="700">
+<img src="https://github.com/user-attachments/assets/ba945a55-0d2d-47cc-ad4a-d90ba5d1df80" width="700">
 
 ## Calibración de los Sensores
 Para calibrar los sensores hemos usado un metro y un obstáculo (más grande para las medidas lejanas, y más pequeño para las cercanas). Este lo poníamos a una distancia conocida de forma perpendicular al sensor, y veíamos la salida que nos proporcionaba.
 
-![Calibrando Sensores](https://github.com/user-attachments/assets/be31c398-8f2c-4b18-8715-78334221c8f4)
+![Calibrando Sensores](https://github.com/user-attachments/assets/15d05c0d-8fbc-4c7a-8c10-650b17810548)
 
 Fuimos anotando las diferentes medidas para los tres láseres.
 
@@ -94,17 +95,18 @@ En este caso los dos son muy similares, con un desvío aproximado de -2cm.
 ## Vídeo Evitando Paredes
 Con todo esto finalmente nuestro PIERO puede detectar y evitar los obstáculos y las paredes.
 
-https://github.com/user-attachments/assets/35afd0a8-d614-4e66-9bf9-46e6dc77873f
+https://github.com/user-attachments/assets/64b096b1-885b-4883-9d55-ba6fa2227d4c
 
 
 Como se puede observar en el vídeo inicialmente recorre unos metros sin desviarse prácticamente nada y cuando se arrincona logra salir sin problemas. Al final del vídeo también podemos ver como esquiva la pata de la mesa sin dificultad. En este vídeo al estar todas las paredes cerca no se puede apreciar fácilmente la señalización de las luces.
 
-https://github.com/user-attachments/assets/8fff684a-7ddc-4abc-8901-c268079df844
+https://github.com/user-attachments/assets/da78ba9d-c92b-40d6-b7d3-67b904eccf76
+
 
 # PIERO 1.1
 En el primer diseño, los sensores sonar US-016 se encontraban tan juntos que generaban entre ellos interferencias, haciendo que las medidas que recibían no fuesen estables. Por tanto, para mejorar este problema junto a otros problemas menores se rediseño el chasis. Además, para añadir robustez, al ver que  los láseres son más estables que los sonar se han añadido dos más a los laterales para así tener una red de sensores más completa.
 
-Este nuevo diseño se ha hecho añadiendo las modificaciones al diseño anterior, y volviendo a imprimir. Por tanto, al ser un proceso idéntico al que se puede encontrar en [Diseño del Chasis](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#chasis-del-piero), [Impresión del Chasis](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Impresi%C3%B3n-del-Chasis-y-primer-Branch#impresi%C3%B3n-del-chasis) y [Montaje del PIERO](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Montaje-del-PIERO), no se volverá a detallar todos estos aspectos individualmente. Únicamente enumeraremos las diferencias de esta segunda versión respecto a la primera:
+Este nuevo diseño se ha hecho añadiendo las modificaciones al diseño anterior, y volviendo a imprimir. Por tanto, al ser un proceso idéntico al que se puede encontrar en [Diseño del Chasis](https://github.com/andresgarp/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis#chasis-del-piero), [Impresión del Chasis](https://github.com/andresgarp/PIERO/wiki/Impresi%C3%B3n-del-Chasis-y-primer-Branch#impresi%C3%B3n-del-chasis) y [Montaje del PIERO](https://github.com/andresgarp/PIERO/wiki/Montaje-del-PIERO), no se volverá a detallar todos estos aspectos individualmente. Únicamente enumeraremos las diferencias de esta segunda versión respecto a la primera:
 
 ### Cambios de diseño
 - Separar los US-016 respecto al centro
@@ -127,10 +129,10 @@ Este nuevo diseño se ha hecho añadiendo las modificaciones al diseño anterior
 Si vemos el modelo desde Solidworks de este nuevo diseño sería:
 
 
-![Modelo desde arriba](https://github.com/user-attachments/assets/00309324-48fa-4f35-99c2-99b3ab608ca9)
+![Modelo desde arriba](https://github.com/user-attachments/assets/b48ab413-c7a1-4167-bd1b-00eabacf4a26)
 
-![Modelo desde enfrente](https://github.com/user-attachments/assets/ac5d2363-5b82-4e4d-b756-ff0a9f3a400c)
+![Modelo desde enfrente](https://github.com/user-attachments/assets/8ffce3b1-9592-40e7-872a-3bcba8dd79da)
 
 Y una vez montado, a falta de añadir los láseres:
 
-![Piero 1.1 Montado](https://github.com/user-attachments/assets/1d59763d-42e0-4e42-866c-a81711623d91)
+![Piero 1.1 Montado](https://github.com/user-attachments/assets/68fa6f2e-37c9-4ce1-bea9-46db8ede4964)
