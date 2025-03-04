@@ -1,10 +1,10 @@
 Con el chasis ya impreso, esta semana hemos podido montar todos los componentes en el PIERO y probar su funcionamiento con los primeros programas que hicimos las pasadas semanas.
 
 ### ÍNDICE
-1. [Tuercas y tornillos](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Montaje-del-PIERO#tuercas-y-tornillos)
-2. [Cableado](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Montaje-del-PIERO#cableado)
-   - [Circuito 12V](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Montaje-del-PIERO#circuito-12v)
-   - [Conexión sensores y actuadores](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki/Montaje-del-PIERO#conexi%C3%B3n-sensores-y-actuadores)
+1. [Tuercas y tornillos](https://github.com/andresgarp/PIERO/wiki/Montaje-del-PIERO#tuercas-y-tornillos)
+2. [Cableado](https://github.com/andresgarp/PIERO/wiki/Montaje-del-PIERO#cableado)
+   - [Circuito 12V](https://github.com/andresgarp/PIERO/wiki/Montaje-del-PIERO#circuito-12v)
+   - [Conexión sensores y actuadores](https://github.com/andresgarp/PIERO/wiki/Montaje-del-PIERO#conexi%C3%B3n-sensores-y-actuadores)
 
 # Tuercas y tornillos
 El primer paso de todos era atornillas los diferentes componentes al chasis. Si se observan las imágenes del chasis, o los croquis de este, se podrá observar que hay una gran variedad de agujeros ya preparados donde irán los diferentes sensores. Todos estos huecos se han diseñado previamente con la idea de usar tuercas de inserción roscadas.
@@ -12,13 +12,13 @@ El primer paso de todos era atornillas los diferentes componentes al chasis. Si 
 
 Para nuestro PIERO se han usado M2x3x3.2, M2x4x3.2, M2.5x3x3.5 y M3x5x4. El montaje de estas tuercas es muy simple, únicamente debe introducirse por los agujeros preparados aplicándole calor, en nuestro caso para el calor se ha usado un soldador.
 
-<img src="https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/5_MontajePIERO/Tuerca%20de%20Inserci%C3%B3n.jpg" height="400">
+<img src="https://github.com/user-attachments/assets/3c3dcc18-5da0-4c66-b19e-f5907c1d4ee8" height="400">
 
-<img src="https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/5_MontajePIERO/Tornillo%20roscado%20en%20tuerca%20de%20inserci%C3%B3n.jpg" height="400">
+<img src="https://github.com/user-attachments/assets/f2d65e78-ad43-43c2-acf2-972dfab93ff6" height="400">
 
 > Tuerca M3x5x4 y tornillo M3 de la cubierta inferior
 
-> [Medidas de las tuercas y los tornillos](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/5_MontajePIERO/Medidas%20Tuercas%20y%20Tornillos.jpg)
+> [Medidas de las tuercas y los tornillos](https://github.com/user-attachments/assets/3683416f-1b81-404e-ba59-6386ea07fa79)
 
 Los componentes que se han montado con cada tipo de tuerca son
 * **M2x3x3.2**
@@ -46,7 +46,7 @@ Este circuito es alimentado por las tres pilas 18650 y su principal función es 
 
 Todo esto se puede visualizar claramente en el siguiente esquema.
 
-![Esquema circuito 12V](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/5_MontajePIERO/Esquema%20Circuito%2012V.png)
+![Esquema circuito 12V](https://github.com/user-attachments/assets/830cf1d7-8b82-4e9b-8a91-4f8433a45103)
 
 Como se puede observar, todos los componentes están en paralelos a excepción, evidentemente del interruptor. Así mismo, se usará un conversor de corriente continua a corriente continua (DC-DC) que adapte los 12V del circuito a 7.5V para el Arduino, para asegurar que la tensión se encuentra siempre en el rango recomendado de entre 7V y 12V y evitar saturar el regulador.
 También se puede observar todos los pines/cables a los que se conectará en cada componente.
@@ -84,9 +84,9 @@ Los cables I2C serán:
 
 En total todo el cableado del PIERO 1.0 sería el que se puede ver en las imágenes.
 
-<img src="https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/5_MontajePIERO/Cableado%20Piero%20Arriba.jpg" height="500">
+<img src="https://github.com/user-attachments/assets/4dceef3a-07df-42ea-81cc-02b6806c0b5a" height="500">
 
-<img src="https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/blob/master/Imagenes/5_MontajePIERO/Cableado%20Piero%20Debajo.jpg" height="500">
+<img src="https://github.com/user-attachments/assets/e2d81ce9-58e9-46d5-aa18-a3d801df618d" height="500">
 
 > En la imagen no hay ningún láser montado porque para dicha fecha no hacían falta.
 
