@@ -2,7 +2,7 @@ Esta es una copia de la wiki individual que hice para la asignatura de laborator
 > [Wiki PIERO Grupo 05](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki).
 
 ## ¿Cómo funciona esta wiki?
-Cada semana he ido subiendo el trabajo que he realizado a la wiki. Por eso, hay una página destinada a cada semana donde he documentado todas las tareas realizadas durante ese periodo o relacionadas a ese periodo, con un título que adelante de que va a tratar cada página:
+Cada semana he ido subiendo el trabajo que he realizado a la wiki. Por lo tanto, hay una página destinada a cada semana donde he documentado todas las tareas realizadas durante ese periodo o relacionadas a ese periodo, con un título que adelante de que va a tratar cada página:
 1. [Partes del Piero](https://github.com/andresgarp/PIERO/wiki/Partes-del-PIERO)
 2. [Primeros modelos en Simulink](https://github.com/andresgarp/PIERO/wiki/Primeros-modelos-en-Simulink)
 3. [Primeros Controladores y Diseño del Chasis](https://github.com/andresgarp/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis)
