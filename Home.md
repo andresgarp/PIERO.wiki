@@ -1,8 +1,7 @@
-Esta es una copia de la wiki individual que hice para la asignatura de laboratorio de robótica. Aquí he publicando todo el trabajo tanto de programación, de investigación como construcción del PIERO para la asignatura. Pertenezco al grupo 5, para ver el desarrollo que ha hecho cada componente del grupo te facilito el enlace a la wiki del grupo:
-> [Wiki PIERO Grupo 05](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki).
+Este es el diario de desarrollo del proyecto realizado para la asignatura de laboratorio de robótica. El objetivo de esta era programar un robot móvil. Pero en mi caso se fue más allá y se diseño y construyó de 0 todo el robot. Aquí se encuentra recogido todo el trabajo tanto de programación, de investigación como construcción del robot PIERO para la asignatura.
 
 ## ¿Cómo funciona esta wiki?
-Cada semana he ido subiendo el trabajo que he realizado a la wiki. Por lo tanto, hay una página destinada a cada semana donde he documentado todas las tareas realizadas durante ese periodo o relacionadas a ese periodo, con un título que adelante de que va a tratar cada página:
+Cada semana fui subiendo el trabajo realizado a la wiki. Por lo cual, hay una página destinada a cada semana donde he documentado todas las tareas realizadas durante ese periodo o relacionadas a ese periodo, con un título que adelante de que va a tratar cada página:
 1. [Partes del Piero](https://github.com/andresgarp/PIERO/wiki/Partes-del-PIERO)
 2. [Primeros modelos en Simulink](https://github.com/andresgarp/PIERO/wiki/Primeros-modelos-en-Simulink)
 3. [Primeros Controladores y Diseño del Chasis](https://github.com/andresgarp/PIERO/wiki/Primeros-Controladores-y-Dise%C3%B1o-del-Chasis)
@@ -15,3 +14,6 @@ Cada semana he ido subiendo el trabajo que he realizado a la wiki. Por lo tanto,
 10. [Control en Orientación](https://github.com/andresgarp/PIERO/wiki/Control-en-Orientaci%C3%B3n)
 11. [Versión final](https://github.com/andresgarp/PIERO/wiki/Versi%C3%B3n-final)
 12. [Trayectoria con evasión de obstáculos](https://github.com/andresgarp/PIERO/wiki/Trayectoria-con-evasi%C3%B3n-de-obst%C3%A1culos)
+
+Pese a que cada componente desarolló un proyecto individualmente, para la asignatura estábamos agrupados en grupos. Pertenezco al grupo 5, para ver el desarrollo que ha hecho cada componente del grupo te facilito el enlace a la wiki del grupo:
+> [Wiki PIERO Grupo 05](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki).
