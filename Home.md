@@ -1,5 +1,8 @@
 Este es el diario de desarrollo del proyecto realizado para la asignatura de laboratorio de robótica. El objetivo de esta era programar un robot móvil. Pero en mi caso se fue más allá y se diseño y construyó de 0 todo el robot. Aquí se encuentra recogido todo el trabajo tanto de programación, de investigación como construcción del robot PIERO para la asignatura.
 
+<img src="https://github.com/user-attachments/assets/25309f63-08ca-412b-bc48-b7e65d8c1c58" width="400">
+
+
 ## ¿Cómo funciona esta wiki?
 Cada semana fui subiendo el trabajo realizado a la wiki. Por lo cual, hay una página destinada a cada semana donde he documentado todas las tareas realizadas durante ese periodo o relacionadas a ese periodo, con un título que adelante de que va a tratar cada página:
 1. [Partes del Piero](https://github.com/andresgarp/PIERO/wiki/Partes-del-PIERO)
